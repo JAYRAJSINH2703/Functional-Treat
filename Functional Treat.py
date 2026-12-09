@@ -52,9 +52,27 @@ d=0
 e=0
 f=0
 
-if (marks>=40):
-    a+=1
-    
+for mark in marks:
+ if (mark>=90):
+     a+=1
+ elif (mark>=80):
+     b+=1
+ elif (mark>=70):
+     c+=1
+ elif (mark>=60):
+     d+=1   
+ elif (mark>=50):
+     e+=1
+ elif (mark>=40):
+     f+=1
+
+
+print("Grade A student :",a)
+print("Grade B student :",b)
+print("Grade C student :",c)
+print("Grade D student :",d)
+print("Grade E student :",e)
+print("Grade F student :",f)
 
 
 

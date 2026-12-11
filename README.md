@@ -13,6 +13,17 @@
 
 ---
 
+
+## Screen Shot 📸:
+
+<img width="804" height="627" alt="Screenshot 2026-12-11 at 3 09 57 PM" src="https://github.com/user-attachments/assets/ba3e734b-defa-4888-9d1c-4a001d3f5d03" />
+
+
+<img width="771" height="647" alt="Screenshot 2026-12-11 at 3 10 12 PM" src="https://github.com/user-attachments/assets/c51e4cc3-31e5-4f41-bce3-045b28805c10" />
+
+
+<img width="758" height="574" alt="Screenshot 2026-12-11 at 3 10 26 PM" src="https://github.com/user-attachments/assets/28a8207d-97b4-4311-8210-c56762bce52d" />
+
 ## 📌 About The Project
 
 **Functional Treat** is a beginner-friendly Python project designed to analyse student examination marks using Python lists, loops, conditional statements, and built-in functions.
